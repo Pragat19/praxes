@@ -18,7 +18,7 @@ const Step1EventFees = ({ nextStep }) => {
             <tr style={{ borderBottom: '2px solid rgba(212, 175, 55, 0.4)' }}>
               <th className="table-header">Event Name</th>
               <th className="table-header">Registration Fee</th>
-              <th className="table-header">Team Limit</th>
+              <th className="table-header team-limit-col">Team Limit</th>
             </tr>
           </thead>
           <tbody>
@@ -26,7 +26,7 @@ const Step1EventFees = ({ nextStep }) => {
               <tr key={event.id} style={{ borderBottom: '1px solid rgba(255,255,255,0.1)', background: idx % 2 === 0 ? 'rgba(0,0,0,0.2)' : 'transparent' }}>
                 <td className="table-cell">{event.name}</td>
                 <td className="table-cell">₹{event.fee}</td>
-                <td className="table-cell">{event.limit}</td>
+                <td className="table-cell team-limit-col">{event.limit}</td>
               </tr>
             ))}
           </tbody>

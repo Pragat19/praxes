@@ -175,6 +175,11 @@
     padding: 0.5rem;
     font-size: 0.85rem;
   }
+  .team-limit-col {
+    font-size: 0.75rem;
+    padding: 0.4rem;
+    width: 25%;
+  }
   .upi-pill {
     padding: 0.5rem 0.75rem !important;
     border-radius: 30px !important;

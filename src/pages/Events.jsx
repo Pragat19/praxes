@@ -58,7 +58,7 @@ const Events = () => {
 
       {/* Main Coordinators Section */}
       <div className="card" style={{ maxWidth: '800px', margin: '4rem auto 0', padding: '2.5rem 2rem', textAlign: 'center', background: 'rgba(11, 218, 81, 0.03)' }}>
-        <h2 className="glow-text-emerald" style={{ marginBottom: '2rem', fontSize: '2rem', letterSpacing: '1px' }}>Main Co-ordinators PRAXES 2K26</h2>
+        <h2 className="glow-text-emerald main-coordinators-title">Main Co-ordinators PRAXES 2K26</h2>
         <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '1rem' }}>
           {coordinators.map((name, index) => (
             <div key={index} style={{ 
